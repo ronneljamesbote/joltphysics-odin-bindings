@@ -1,0 +1,8 @@
+build/
+vendor/joltc/build/
+*.bin
+*.so
+*.dylib
+*.dll
+*.exe
+.DS_Store
