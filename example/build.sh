@@ -6,7 +6,7 @@ set -eu
 cd "$(dirname "$0")/.."
 
 if [ ! -d "vendor/joltc/build/static/lib" ]; then
-    echo "Error: joltc not built. Run ./build_joltc.sh static first."
+    echo "Error: joltc not built. Run ./build_joltc.sh static first."; echo "  (Make sure vendor/joltc/ exists: git clone https://github.com/amerkoleci/joltc.git vendor/joltc)"
     exit 1
 fi
 

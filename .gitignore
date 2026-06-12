@@ -1,5 +1,5 @@
 build/
-vendor/joltc/build/
+vendor/joltc/
 *.bin
 *.so
 *.dylib

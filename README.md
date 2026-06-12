@@ -14,11 +14,14 @@ Odin foreign function bindings for [Jolt Physics](https://github.com/jrouwe/Jolt
 ## Quick start
 
 ```sh
-# Clone with submodules
-git clone --recurse-submodules https://github.com/ronneljamesbote/joltphysics-odin-bindings.git
+# Clone the bindings
+git clone https://github.com/ronneljamesbote/joltphysics-odin-bindings.git
 cd joltphysics-odin-binding
 
-# Build joltc (the C wrapper) as a static library
+# Clone joltc (the C wrapper) into vendor/
+git clone https://github.com/amerkoleci/joltc.git vendor/joltc
+
+# Build joltc as a static library
 ./build_joltc.sh static
 ```
 
@@ -115,4 +118,6 @@ The shared library is needed if you want your physics state to survive DLL reloa
 
 This project is MIT licensed. See `LICENSE`.
 
-The bindings wrap [joltc](https://github.com/amerkoleci/joltc) (MIT) which wraps [Jolt Physics](https://github.com/jrouwe/JoltPhysics) (MIT).
+The bindings wrap [joltc](https://github.com/amerkoleci/joltc) by Amer Koleci (MIT) which wraps [Jolt Physics](https://github.com/jrouwe/JoltPhysics) by Jorrit Rouwe (MIT).
+
+**Attribution:** This project uses [joltc](https://github.com/amerkoleci/joltc), a C wrapper for Jolt Physics. joltc is MIT licensed and is the work of Amer Koleci. When building, clone joltc into `vendor/joltc` as shown in the quick start.

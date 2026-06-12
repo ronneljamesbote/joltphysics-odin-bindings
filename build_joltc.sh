@@ -11,8 +11,8 @@ set -eu
 LINKAGE="${1:-static}"
 
 if [ ! -f "vendor/joltc/CMakeLists.txt" ]; then
-    echo "Error: vendor/joltc/ not found. Did you clone with --recurse-submodules?"
-    exit 1
+    echo "vendor/joltc/ not found. Cloning joltc..."
+    git clone https://github.com/amerkoleci/joltc.git vendor/joltc
 fi
 
 if ! command -v cmake &>/dev/null; then
