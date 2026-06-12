@@ -16,7 +16,7 @@ Odin foreign function bindings for [Jolt Physics](https://github.com/jrouwe/Jolt
 ```sh
 # Clone with submodules
 git clone --recurse-submodules https://github.com/ronneljamesbote/joltphysics-odin-bindings.git
-cd joltphysics-odin
+cd joltphysics-odin-binding
 
 # Build joltc (the C wrapper) as a static library
 ./build_joltc.sh static
